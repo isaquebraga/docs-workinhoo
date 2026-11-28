@@ -30,8 +30,7 @@ const config = {
       {
         docs: {
           sidebarPath: './sidebars.js',
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+          editUrl: 'https://github.com/isaquebraga/docs-workinhoo/tree/main/',
         },
         blog: {
           showReadingTime: true,
@@ -39,8 +38,7 @@ const config = {
             type: ['rss', 'atom'],
             xslt: true,
           },
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+          editUrl: 'https://github.com/isaquebraga/docs-workinhoo/tree/main/',
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
           onUntruncatedBlogPosts: 'warn',
@@ -58,9 +56,9 @@ const config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'My Site',
+      title: 'Workinhoo',
       logo: {
-        alt: 'My Site Logo',
+        alt: 'Logo do Workinhoo',
         src: 'img/logo.svg',
       },
       items: [
@@ -68,11 +66,11 @@ const config = {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: 'Tutorial',
+          label: 'Documentação',
         },
-        { to: '/blog', label: 'Blog', position: 'left' },
+        { to: '/blog', label: 'Novidades', position: 'left' },
         {
-          href: 'https://github.com/facebook/docusaurus',
+          href: 'https://github.com/isaquebraga/docs-workinhoo',
           label: 'GitHub',
           position: 'right',
         },
@@ -82,46 +80,42 @@ const config = {
       style: 'dark',
       links: [
         {
-          title: 'Docs',
+          title: 'Documentação',
           items: [
             {
-              label: 'Tutorial',
+              label: 'Visão geral',
               to: '/docs/intro',
             },
           ],
         },
         {
-          title: 'Community',
+          title: 'Workinhoo',
           items: [
             {
-              label: 'Stack Overflow',
-              href: 'https://stackoverflow.com/questions/tagged/docusaurus',
+              label: 'Repositório do sistema',
+              href: 'https://github.com/quokequack/Workinhoo',
             },
             {
-              label: 'Discord',
-              href: 'https://discordapp.com/invite/docusaurus',
-            },
-            {
-              label: 'X',
-              href: 'https://x.com/docusaurus',
+              label: 'Wiki do projeto',
+              href: 'https://github.com/quokequack/Workinhoo/wiki',
             },
           ],
         },
         {
-          title: 'More',
+          title: 'Mais',
           items: [
             {
-              label: 'Blog',
+              label: 'Novidades',
               to: '/blog',
             },
             {
               label: 'GitHub',
-              href: 'https://github.com/facebook/docusaurus',
+              href: 'https://github.com/isaquebraga/docs-workinhoo',
             },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Isaque de Souza Braga - IFAL. Feito com Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,
