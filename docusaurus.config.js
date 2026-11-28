@@ -1,25 +1,27 @@
 import { themes as prismThemes } from 'prism-react-renderer';
 
 const config = {
-  title: 'My Site',
-  tagline: 'Dinosaurs are cool',
+  title: 'Workinhoo',
+  tagline:
+    'Documentação técnica e guia do usuário do marketplace de trabalhos informais',
   favicon: 'img/favicon.ico',
 
   future: {
     v4: true,
   },
 
-  url: 'https://your-docusaurus-site.example.com',
-  baseUrl: '/',
+  url: 'https://isaquebraga.github.io',
+  baseUrl: '/docs-workinhoo/',
 
-  organizationName: 'facebook',
-  projectName: 'docusaurus',
+  organizationName: 'isaquebraga',
+  projectName: 'docs-workinhoo',
+  trailingSlash: false,
 
   onBrokenLinks: 'throw',
 
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
+    defaultLocale: 'pt-BR',
+    locales: ['pt-BR'],
   },
 
   presets: [
