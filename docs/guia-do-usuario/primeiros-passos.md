@@ -61,3 +61,7 @@ Na tela **Acesse sua conta**, informe o e-mail e a senha e clique em **Entrar**.
 :::note[Validade do código]
 Somente o código mais recente é válido: cada nova solicitação substitui a anterior.
 :::
+
+## Próximos passos
+
+Com a conta criada e confirmada, o contratante já pode encontrar prestadores e [solicitar orçamentos](./orcamentos.md).
