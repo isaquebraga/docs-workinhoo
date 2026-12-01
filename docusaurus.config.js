@@ -125,7 +125,13 @@ const config = {
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
-      additionalLanguages: ['bash', 'powershell', 'ini'],
+      additionalLanguages: [
+        'bash',
+        'powershell',
+        'ini',
+        'markup-templating',
+        'php',
+      ],
     },
   },
 };

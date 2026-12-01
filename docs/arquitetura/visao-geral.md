@@ -7,7 +7,7 @@ description: Componentes do Workinhoo, tecnologias utilizadas, organização do 
 
 # Visão geral da arquitetura
 
-O Workinhoo segue uma arquitetura cliente-servidor. O front-end é uma aplicação de página única (SPA) executada no navegador, que consome uma API REST responsável pelas regras de negócio e pelo acesso ao banco de dados. O diagrama a seguir apresenta os componentes e a comunicação entre eles.
+O Workinhoo segue uma arquitetura cliente-servidor. O front-end é uma aplicação de página única (SPA) executada no navegador, que consome uma API REST responsável pelas regras de negócio e pelo acesso ao banco de dados, cujas tabelas estão descritas no [modelo de dados](./modelo-de-dados.md). O diagrama a seguir apresenta os componentes e a comunicação entre eles.
 
 ```mermaid
 flowchart LR
