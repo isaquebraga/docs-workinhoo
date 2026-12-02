@@ -38,6 +38,9 @@ const config = {
           editUrl: 'https://github.com/isaquebraga/docs-workinhoo/tree/main/',
         },
         blog: {
+          blogTitle: 'Novidades',
+          blogDescription: 'Novidades e versões da documentação do Workinhoo',
+          blogSidebarTitle: 'Posts recentes',
           showReadingTime: true,
           feedOptions: {
             type: ['rss', 'atom'],
