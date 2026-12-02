@@ -56,7 +56,7 @@ const config = {
   ],
 
   themeConfig: {
-    image: 'img/docusaurus-social-card.jpg',
+    image: 'img/workinhoo-social-card.png',
     colorMode: {
       respectPrefersColorScheme: true,
     },

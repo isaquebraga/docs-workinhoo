@@ -20,7 +20,7 @@ function HomepageHeader() {
           <Link
             className="button button--secondary button--lg"
             to="/docs/intro">
-            Docusaurus Tutorial - 5min ⏱️
+            Ler a documentação
           </Link>
         </div>
       </div>
@@ -29,11 +29,10 @@ function HomepageHeader() {
 }
 
 export default function Home() {
-  const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
+      title="Início"
+      description="Documentação técnica e guia do usuário do Workinhoo, marketplace de trabalhos informais.">
       <HomepageHeader />
       <main>
         <HomepageFeatures />
