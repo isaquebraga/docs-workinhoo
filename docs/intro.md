@@ -15,6 +15,11 @@ O **Workinhoo** é um marketplace de trabalhos informais que aproxima quem preci
 
 Os trabalhadores informais dependem quase exclusivamente da indicação "boca a boca" para divulgar os seus serviços. Quem precisa contratar, por sua vez, nem sempre sabe a quem recorrer. O Workinhoo reúne essas duas pontas em um único lugar, com foco na comunidade local de Alagoas.
 
+## Para quem é esta documentação
+
+- **Usuários:** o [Guia do Usuário](./guia-do-usuario/primeiros-passos.md) explica como criar uma conta, encontrar prestadores e [solicitar orçamentos](./guia-do-usuario/orcamentos.md).
+- **Desenvolvedores:** a [Arquitetura](./arquitetura/visao-geral.md) apresenta os componentes do sistema, e o guia de [Instalação](./guia-do-usuario/instalacao.mdx) mostra como executá-lo localmente.
+
 ## Perfis de usuário
 
 | Perfil | O que faz no sistema |

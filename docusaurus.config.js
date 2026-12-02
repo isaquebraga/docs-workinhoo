@@ -91,6 +91,14 @@ const config = {
               label: 'Visão geral',
               to: '/docs/intro',
             },
+            {
+              label: 'Guia do Usuário',
+              to: '/docs/category/guia-do-usuario',
+            },
+            {
+              label: 'Arquitetura',
+              to: '/docs/category/arquitetura',
+            },
           ],
         },
         {
