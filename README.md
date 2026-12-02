@@ -1,43 +1,54 @@
-# Website
+# Documentação do Workinhoo
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Site de documentação técnica do **Workinhoo**, marketplace de trabalhos informais desenvolvido no Projeto Integrador do Bacharelado em Sistemas de Informação do IFAL. O site foi construído com o [Docusaurus](https://docusaurus.io/) e segue a abordagem *Docs as Code*: o conteúdo é escrito em Markdown e MDX, versionado com Git e publicado automaticamente no GitHub Pages pelo GitHub Actions.
 
-## Installation
+**Site publicado:** https://isaquebraga.github.io/docs-workinhoo/
+
+## Conteúdo
+
+- **Guia do Usuário:** instalação no Windows e no Linux, primeiros passos e solicitação de orçamentos.
+- **Arquitetura:** visão geral, modelo de dados e API REST.
+- **Novidades:** registro das versões da documentação.
+
+## Requisitos
+
+- Node.js 20 ou superior (recomenda-se a versão LTS)
+- npm
+
+## Executar localmente
 
 ```bash
 npm install
-```
-
-**Note**: feel free to use the package manager of your choice.
-
-## Local Development
-
-```bash
 npm run start
 ```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+O site abre em `http://localhost:3000/docs-workinhoo/` e é recarregado automaticamente a cada alteração salva.
 
-## Build
+## Gerar a versão de produção
 
 ```bash
 npm run build
+npm run serve
 ```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+O comando `build` gera o site estático na pasta `build/` e falha se houver links quebrados; o `serve` exibe o resultado final localmente.
 
-## Deployment
+## Estrutura
 
-Using SSH:
+| Pasta ou arquivo | Conteúdo |
+| --- | --- |
+| `docs/` | Páginas da documentação, organizadas nas categorias Guia do Usuário e Arquitetura |
+| `blog/` | Posts de novidades, autores e etiquetas |
+| `src/pages/` | Página inicial e página Sobre |
+| `src/css/custom.css` | Cores do tema |
+| `static/img/` | Logo, favicon e imagens |
+| `docusaurus.config.js` | Configuração geral do site |
+| `.github/workflows/deploy.yml` | Publicação no GitHub Pages |
 
-```bash
-USE_SSH=true npm run deploy
-```
+## Publicação
 
-Not using SSH:
+A cada `git push` na branch `main`, o workflow `.github/workflows/deploy.yml` instala as dependências com `npm ci`, gera o site com `npm run build` e publica a pasta `build/` no GitHub Pages.
 
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
+## Créditos
 
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+Documentação produzida por Isaque de Souza Braga na disciplina Tópicos Especiais em Sistemas de Informação, ministrada pelo professor Elvys Alves Soares no IFAL Campus Maceió. O Workinhoo é desenvolvido pela equipe do Projeto Integrador, e o código-fonte está disponível em [quokequack/Workinhoo](https://github.com/quokequack/Workinhoo).
