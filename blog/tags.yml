@@ -2,3 +2,7 @@ lancamento:
   label: Lançamento
   permalink: /lancamento
   description: Novas versões do sistema
+especificacao:
+  label: Especificação
+  permalink: /especificacao
+  description: Artefatos de análise e projeto do sistema
