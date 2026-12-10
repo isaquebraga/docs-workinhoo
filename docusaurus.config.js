@@ -3,8 +3,15 @@ import { themes as prismThemes } from 'prism-react-renderer';
 const config = {
   title: 'Workinhoo',
   tagline:
-    'Especificação, documentação técnica e guia do usuário do marketplace de trabalhos informais',
+    'Guia do usuário, especificação e documentação técnica do marketplace de trabalhos informais',
   favicon: 'img/favicon.ico',
+
+  stylesheets: [
+    {
+      href: 'https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap',
+      type: 'text/css',
+    },
+  ],
 
   future: {
     v4: true,
@@ -71,16 +78,16 @@ const config = {
       },
       items: [
         {
-          type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
+          to: '/docs/intro',
           position: 'left',
           label: 'Documentação',
+          activeBaseRegex: '/docs/(?!especificacao-do-projeto)',
         },
         {
-          type: 'doc',
-          docId: 'especificacao-do-projeto',
+          to: '/docs/especificacao-do-projeto',
           position: 'left',
-          label: 'Especificação (AV2)',
+          label: 'Especificação',
+          activeBaseRegex: '/docs/especificacao-do-projeto',
         },
         { to: '/blog', label: 'Novidades', position: 'left' },
         { to: '/sobre', label: 'Sobre', position: 'left' },
@@ -102,7 +109,7 @@ const config = {
               to: '/docs/intro',
             },
             {
-              label: 'Especificação (AV2)',
+              label: 'Especificação do sistema',
               to: '/docs/especificacao-do-projeto',
             },
             {
@@ -150,7 +157,7 @@ const config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Isaque de Souza Braga - IFAL. Feito com Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Equipe Workinhoo. Feito com Docusaurus.`,
     },
     mermaid: {
       theme: { light: 'default', dark: 'dark' },
