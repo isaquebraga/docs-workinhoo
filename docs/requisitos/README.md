@@ -6,7 +6,7 @@ description: "Requisitos funcionais e não funcionais, restrições de escopo e 
 
 # Documento de Requisitos do Workinhoo
 
-Artefato da issue [#76](https://github.com/quokequack/Workinhoo/issues/76), milestone APSI. Lista os requisitos funcionais e não funcionais (de produto, organizacionais e externos), as restrições de escopo e as regras de negócio do Workinhoo, e informa a situação de cada um em relação ao código existente.
+Elaborado na issue [#76](https://github.com/quokequack/Workinhoo/issues/76) do repositório do sistema. Lista os requisitos funcionais e não funcionais (de produto, organizacionais e externos), as restrições de escopo e as regras de negócio do Workinhoo, e informa a situação de cada um em relação ao código existente.
 
 ## 1. Objetivo e escopo
 
@@ -132,7 +132,7 @@ Esta seção corresponde ao "simulador de orçamento" e ao fechamento do serviç
 
 ### 4.7 Como validar os requisitos funcionais
 
-Critério de aceitação de cada requisito funcional, como na coluna "Como validar / testar" da planilha de levantamento de requisitos da disciplina. Os critérios das funcionalidades que já existem servem de base para os testes em Pest da issue #79.
+Critério de aceitação de cada requisito funcional, como na coluna "Como validar / testar" da planilha de levantamento de requisitos. Os critérios das funcionalidades que já existem servem de base para os testes em Pest da issue #79.
 
 | ID | Como validar / testar |
 |---|---|

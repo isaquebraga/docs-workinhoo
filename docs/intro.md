@@ -2,7 +2,7 @@
 sidebar_position: 1
 sidebar_label: Visão geral
 title: Workinhoo
-description: Visão geral do Workinhoo, marketplace de trabalhos informais desenvolvido no Bacharelado em Sistemas de Informação do IFAL.
+description: Visão geral do Workinhoo, marketplace que aproxima contratadores e prestadores de serviços informais da mesma região.
 ---
 
 # Workinhoo
@@ -17,9 +17,9 @@ Os trabalhadores informais dependem quase exclusivamente da indicação "boca a 
 
 ## Para quem é esta documentação
 
-- **Avaliação da disciplina APSI:** a [Especificação do projeto (AV2)](./especificacao-do-projeto.md) reúne os casos de uso principais, os diagramas UML e a arquitetura do sistema.
 - **Usuários:** o [Guia do Usuário](./guia-do-usuario/primeiros-passos.md) explica como criar uma conta, encontrar prestadores e [solicitar orçamentos](./guia-do-usuario/orcamentos.md).
 - **Desenvolvedores:** a [Arquitetura](./arquitetura/README.md) apresenta os componentes, os pacotes, as classes e o padrão MVC do sistema, e o guia de [Instalação](./guia-do-usuario/instalacao.mdx) mostra como executá-lo localmente.
+- **Analistas e equipe do projeto:** a [Especificação do sistema](./especificacao-do-projeto.md) reúne os requisitos, os casos de uso principais, os diagramas UML e a arquitetura.
 
 ## Perfis de usuário
 
@@ -32,6 +32,6 @@ Os trabalhadores informais dependem quase exclusivamente da indicação "boca a 
 
 O Workinhoo não realiza intermediação financeira. A plataforma registra o contato entre contratador e prestador, mas o pagamento, o contrato e o acompanhamento do serviço ficam a cargo das partes.
 
-:::info[Projeto acadêmico]
-O Workinhoo é desenvolvido no componente curricular Projeto Integrador do Bacharelado em Sistemas de Informação do Instituto Federal de Alagoas (IFAL). A especificação do sistema (requisitos, casos de uso, diagramas UML e arquitetura) foi elaborada na disciplina Análise e Projeto de Sistemas de Informação. O código-fonte está disponível no repositório [quokequack/Workinhoo](https://github.com/quokequack/Workinhoo).
+:::info[Código-fonte]
+O código-fonte está disponível no repositório [quokequack/Workinhoo](https://github.com/quokequack/Workinhoo).
 :::

@@ -6,7 +6,7 @@ description: "Arquitetura do Workinhoo: diagrama de pacotes, classes e interface
 
 # Arquitetura do Projeto
 
-Esta seção descreve a arquitetura do Workinhoo, item 3 da AV2 da disciplina Análise e Projeto de Sistemas de Informação. O sistema segue a arquitetura cliente-servidor: o front-end é uma aplicação de página única (SPA) feita com Vue.js, que consome uma API REST feita com Laravel. A API concentra as regras de negócio, a validação dos dados, o acesso ao banco de dados PostgreSQL e o envio de e-mails.
+Esta seção descreve a arquitetura do Workinhoo. O sistema segue a arquitetura cliente-servidor: o front-end é uma aplicação de página única (SPA) feita com Vue.js, que consome uma API REST feita com Laravel. A API concentra as regras de negócio, a validação dos dados, o acesso ao banco de dados PostgreSQL e o envio de e-mails.
 
 | Artefato | Conteúdo |
 |---|---|

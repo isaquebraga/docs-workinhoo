@@ -6,7 +6,7 @@ description: "Diagramas UML da especificação do Workinhoo: atividades, classes
 
 # Diagramas UML
 
-Esta pasta reúne os diagramas UML da especificação do Workinhoo, entregue na AV2 da disciplina Análise e Projeto de Sistemas de Informação (APSI). Os diagramas modelam o processo de orçamento, que concentra os casos de uso principais do sistema: UC25 (Solicitar orçamento), UC26 (Responder orçamento), UC27 (Aceitar orçamento) e UC29 (Recusar orçamento), detalhados na pasta de [casos de uso](../casos-de-uso/README.md).
+Esta pasta reúne os diagramas UML da especificação do Workinhoo. Os diagramas modelam o processo de orçamento, que concentra os casos de uso principais do sistema: UC25 (Solicitar orçamento), UC26 (Responder orçamento), UC27 (Aceitar orçamento) e UC29 (Recusar orçamento), detalhados na pasta de [casos de uso](../casos-de-uso/README.md).
 
 | Diagrama | Categoria UML | O que representa |
 |---|---|---|

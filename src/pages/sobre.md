@@ -1,36 +1,15 @@
 ---
 title: Sobre
-description: Sobre o site de documentação do Workinhoo, criado em Tópicos Especiais em Sistemas de Informação e adotado como documentação oficial da especificação elaborada em Análise e Projeto de Sistemas de Informação, no IFAL Campus Maceió.
+description: Sobre a documentação do Workinhoo, marketplace de trabalhos informais, e sobre a equipe que mantém o sistema.
 ---
 
 # Sobre o projeto
 
-Este site é a documentação oficial do **Workinhoo**, marketplace de trabalhos informais desenvolvido por estudantes do Bacharelado em Sistemas de Informação do IFAL Campus Maceió.
+Este site é a documentação oficial do **Workinhoo**, marketplace de trabalhos informais que aproxima quem precisa de um serviço dos profissionais autônomos da própria região. Aqui ficam o guia do usuário, a especificação do sistema e a documentação técnica da arquitetura.
 
-## Origem do site
+## Equipe
 
-O site foi criado por Isaque de Souza Braga na disciplina Tópicos Especiais em Sistemas de Informação, ministrada pelo professor Elvys Alves Soares, com o guia do usuário e a documentação técnica da arquitetura.
-
-## Especificação do projeto (APSI)
-
-O site também reúne a especificação do sistema entregue na AV2 da disciplina Análise e Projeto de Sistemas de Informação, ministrada pelo professor Augusto Cesar Melo de Oliveira: requisitos, casos de uso principais, diagramas UML e arquitetura. O índice da entrega está na página [Especificação do projeto (AV2)](/docs/especificacao-do-projeto).
-
-| Integrante | GitHub |
-| --- | --- |
-| Andrezza Abreu | [dzzabreu](https://github.com/dzzabreu) |
-| Isaque de Souza Braga | [isaquebraga](https://github.com/isaquebraga) |
-| Maria Luísa Alaquoke | [quokequack](https://github.com/quokequack) |
-| Renilson José da Silva Santos | [renilsou](https://github.com/renilsou) |
-
-A fonte da especificação fica na pasta [`docs/`](https://github.com/quokequack/Workinhoo/tree/main/docs) do repositório principal do sistema, e as páginas deste site são mantidas com o mesmo conteúdo.
-
-## Sobre a documentação
-
-O site segue a abordagem Docs as Code: as páginas são escritas em Markdown e MDX, versionadas com Git no GitHub e publicadas automaticamente no GitHub Pages por um workflow do GitHub Actions a cada envio para a branch `main`. O gerador de sites estáticos utilizado é o Docusaurus 3, e os diagramas UML são escritos em Mermaid, convertidos em imagem pelo próprio site.
-
-## Sobre o sistema documentado
-
-O Workinhoo é desenvolvido no componente curricular Projeto Integrador do Bacharelado em Sistemas de Informação do IFAL pela seguinte equipe:
+O Workinhoo é desenvolvido pela seguinte equipe:
 
 | Integrante            | Papel no projeto                             |
 | --------------------- | -------------------------------------------- |
@@ -41,4 +20,14 @@ O Workinhoo é desenvolvido no componente curricular Projeto Integrador do Bacha
 | Andrezza Abreu        | Desenvolvedora front-end e designer          |
 | Eduardo Calado        | Tester e desenvolvedor back-end              |
 
-Outras informações sobre o sistema estão na [wiki do projeto](https://github.com/quokequack/Workinhoo/wiki).
+O site de documentação foi criado por Isaque de Souza Braga. A [especificação do sistema](/docs/especificacao-do-projeto) (requisitos, casos de uso, diagramas UML e arquitetura) foi elaborada por Andrezza Abreu, Isaque de Souza Braga, Maria Luísa Alaquoke e Renilson José da Silva Santos.
+
+## Como a documentação é feita
+
+O site segue a abordagem Docs as Code: as páginas são escritas em Markdown e MDX, versionadas com Git no GitHub e publicadas automaticamente no GitHub Pages por um workflow do GitHub Actions a cada envio para a branch `main`. O gerador de sites estáticos utilizado é o Docusaurus 3, e os diagramas UML são escritos em Mermaid, convertidos em imagem pelo próprio site.
+
+A fonte da especificação fica na pasta [`docs/`](https://github.com/quokequack/Workinhoo/tree/main/docs) do repositório principal do sistema, e as páginas deste site são mantidas com o mesmo conteúdo.
+
+## Mais informações
+
+O código-fonte está no repositório [quokequack/Workinhoo](https://github.com/quokequack/Workinhoo), e outras informações sobre o sistema estão na [wiki do projeto](https://github.com/quokequack/Workinhoo/wiki).

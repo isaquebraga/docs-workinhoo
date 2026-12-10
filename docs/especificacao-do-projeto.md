@@ -1,17 +1,19 @@
 ---
 sidebar_position: 2
-sidebar_label: "Especificação do projeto (AV2)"
-title: "Especificação do Projeto do Sistema (AV2)"
-description: "Índice da especificação do Workinhoo entregue na AV2 de Análise e Projeto de Sistemas de Informação: casos de uso, modelagem UML e arquitetura."
+sidebar_label: "Especificação do sistema"
+title: "Especificação do Sistema"
+description: "Índice da especificação do Workinhoo: requisitos, casos de uso, modelagem UML e arquitetura."
 ---
 
-# Especificação do Projeto do Sistema (AV2)
+# Especificação do Sistema
 
-Especificação do Workinhoo entregue na AV2 da disciplina **Análise e Projeto de Sistemas de Informação (APSI)**, do Bacharelado em Sistemas de Informação do Instituto Federal de Alagoas (IFAL), ministrada pelo professor Augusto Cesar Melo de Oliveira.
+A especificação descreve o que o Workinhoo deve fazer e como ele está organizado por dentro. Ela parte do documento de requisitos, detalha os casos de uso do processo de orçamento, modela esse processo com diagramas UML e situa as classes envolvidas na arquitetura do sistema.
 
 A fonte destas páginas fica na pasta [`docs/`](https://github.com/quokequack/Workinhoo/tree/main/docs) do repositório principal do sistema, junto com o código.
 
 ## Equipe
+
+A especificação foi elaborada por:
 
 | Integrante | GitHub |
 |---|---|
@@ -20,17 +22,18 @@ A fonte destas páginas fica na pasta [`docs/`](https://github.com/quokequack/Wo
 | Maria Luísa Alaquoke | [quokequack](https://github.com/quokequack) |
 | Renilson José da Silva Santos | [renilsou](https://github.com/renilsou) |
 
-## Itens da AV2
+## Artefatos
 
-| Item | Exigência | Onde está |
-|---|---|---|
-| 1 | Pelo menos três casos de uso principais detalhados, um por integrante da equipe | Quatro casos de uso do processo de orçamento, o que corresponde a um por integrante: [UC25 Solicitar orçamento](./casos-de-uso/UC25-solicitar-orcamento.md), [UC26 Responder orçamento](./casos-de-uso/UC26-responder-orcamento.md), [UC27 Aceitar orçamento](./casos-de-uso/UC27-aceitar-orcamento.md) e [UC29 Recusar orçamento](./casos-de-uso/UC29-recusar-orcamento.md) |
-| 2 | Diagrama de atividade de um processo importante do sistema | [Diagrama de atividades do processo de contratação de serviço](./diagramas/atividade/README.md) |
-| 2 | Diagramas de classes VCP dos casos de uso principais | [Diagramas VCP](./diagramas/vcp/README.md) da UC25, da UC26, da UC27 e da UC29 |
-| 2 | Diagramas de interação (sequência e comunicação) dos casos de uso principais | [Diagramas de sequência](./diagramas/sequencia/README.md) e [diagramas de comunicação](./diagramas/comunicacao/README.md) dos quatro casos de uso |
-| 3 | Diagrama de pacotes | [Diagrama de pacotes](./arquitetura/diagrama-de-pacotes.md) do sistema e do pacote `app` da API |
-| 3 | Classes e interfaces | [Classes e interfaces](./arquitetura/classes-e-interfaces.md) da API e do front-end |
-| 3 | Padrão MVC e framework usado | [Padrão MVC e frameworks](./arquitetura/mvc-e-framework.md): Laravel 13 na API e Vue.js 3 no front-end |
+| Artefato | O que contém |
+|---|---|
+| [Documento de requisitos](./requisitos/README.md) | Requisitos funcionais e não funcionais, restrições de escopo e regras de negócio (RN) |
+| [Casos de uso](./casos-de-uso/README.md) | Detalhamento do processo de orçamento: [UC25 Solicitar orçamento](./casos-de-uso/UC25-solicitar-orcamento.md), [UC26 Responder orçamento](./casos-de-uso/UC26-responder-orcamento.md), [UC27 Aceitar orçamento](./casos-de-uso/UC27-aceitar-orcamento.md) e [UC29 Recusar orçamento](./casos-de-uso/UC29-recusar-orcamento.md) |
+| [Diagrama de atividades](./diagramas/atividade/README.md) | O processo de contratação de serviço, da busca do prestador à avaliação mútua |
+| [Diagramas VCP](./diagramas/vcp/README.md) | As classes de fronteira, controle e entidade de cada caso de uso |
+| [Diagramas de sequência](./diagramas/sequencia/README.md) e [de comunicação](./diagramas/comunicacao/README.md) | A troca de mensagens entre as classes nos quatro casos de uso |
+| [Diagrama de pacotes](./arquitetura/diagrama-de-pacotes.md) | Os pacotes do sistema e do diretório `app` da API |
+| [Classes e interfaces](./arquitetura/classes-e-interfaces.md) | As classes e interfaces da API e do front-end |
+| [Padrão MVC e frameworks](./arquitetura/mvc-e-framework.md) | Como o Laravel 13 (API) e o Vue.js 3 (front-end) aplicam o MVC |
 
 O [documento de requisitos](./requisitos/README.md) é a base dos casos de uso e da modelagem: ele define os requisitos funcionais e não funcionais e as regras de negócio (RN) citadas nos casos de uso e nos diagramas.
 

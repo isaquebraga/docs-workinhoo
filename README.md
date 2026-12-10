@@ -1,12 +1,12 @@
 # Documentação do Workinhoo
 
-Site de documentação oficial do **Workinhoo**, marketplace de trabalhos informais desenvolvido no Bacharelado em Sistemas de Informação do IFAL. Reúne o guia do usuário, a documentação técnica e a especificação do projeto entregue na AV2 de Análise e Projeto de Sistemas de Informação. O site foi construído com o [Docusaurus](https://docusaurus.io/) e segue a abordagem *Docs as Code*: o conteúdo é escrito em Markdown e MDX, versionado com Git e publicado automaticamente no GitHub Pages pelo GitHub Actions.
+Site de documentação oficial do **Workinhoo**, marketplace de trabalhos informais que aproxima contratadores e prestadores de serviços da mesma região. Reúne o guia do usuário, a documentação técnica e a especificação do sistema. O site foi construído com o [Docusaurus](https://docusaurus.io/) e segue a abordagem *Docs as Code*: o conteúdo é escrito em Markdown e MDX, versionado com Git e publicado automaticamente no GitHub Pages pelo GitHub Actions.
 
 **Site publicado:** https://isaquebraga.github.io/docs-workinhoo/
 
 ## Conteúdo
 
-- **Especificação do projeto (AV2):** índice da entrega de Análise e Projeto de Sistemas de Informação.
+- **Especificação do sistema:** índice dos requisitos, casos de uso, diagramas UML e arquitetura.
 - **Requisitos:** requisitos funcionais e não funcionais, restrições de escopo e regras de negócio.
 - **Casos de uso:** UC25, UC26, UC27 e UC29, do processo de orçamento.
 - **Diagramas UML:** atividades, classes VCP, sequência e comunicação.
@@ -61,4 +61,4 @@ Os diagramas são escritos em [Mermaid](https://mermaid.js.org) dentro dos arqui
 
 ## Créditos
 
-Site criado por Isaque de Souza Braga na disciplina Tópicos Especiais em Sistemas de Informação, ministrada pelo professor Elvys Alves Soares no IFAL Campus Maceió. A especificação do projeto foi elaborada por Andrezza Abreu, Isaque de Souza Braga, Maria Luísa Alaquoke e Renilson José da Silva Santos na disciplina Análise e Projeto de Sistemas de Informação, ministrada pelo professor Augusto Cesar Melo de Oliveira. O Workinhoo é desenvolvido pela equipe do Projeto Integrador, e o código-fonte está disponível em [quokequack/Workinhoo](https://github.com/quokequack/Workinhoo).
+Documentação mantida pela equipe do Workinhoo. O site foi criado por Isaque de Souza Braga, e a especificação do sistema foi elaborada por Andrezza Abreu, Isaque de Souza Braga, Maria Luísa Alaquoke e Renilson José da Silva Santos. O código-fonte está disponível em [quokequack/Workinhoo](https://github.com/quokequack/Workinhoo).

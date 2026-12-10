@@ -6,7 +6,7 @@ description: "Casos de uso principais do processo de orçamento do Workinhoo: UC
 
 # Detalhamento dos Casos de Uso
 
-Documentação elaborada no contexto da AV2 da disciplina de Análise e Projeto de Sistemas de Informação (APSI), referente à [issue #77](https://github.com/quokequack/Workinhoo/issues/77).
+Os casos de uso foram detalhados na [issue #77](https://github.com/quokequack/Workinhoo/issues/77) do repositório do sistema.
 
 ## Objetivo
 
@@ -21,7 +21,7 @@ Detalhar os casos de uso relacionados ao processo de orçamento de serviços do 
 | UC27 | [Aceitar orçamento](./UC27-aceitar-orcamento.md) | Contratador |
 | UC29 | [Recusar orçamento](./UC29-recusar-orcamento.md) | Contratador |
 
-A UC28 (Enviar orçamento ao WhatsApp) é um caso de uso do Sistema, incluído pela UC27, e não foi detalhada nesta entrega.
+A UC28 (Enviar orçamento ao WhatsApp) é um caso de uso do Sistema, incluído pela UC27, e ainda não foi detalhada nesta documentação.
 
 As regras de negócio citadas nos casos de uso (RN05, RN06 e RN12 a RN17) e as restrições de escopo (RP06 e RP08) estão definidas no [documento de requisitos](../requisitos/README.md).
 

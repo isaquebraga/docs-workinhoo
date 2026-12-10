@@ -6,7 +6,7 @@ description: "Diagrama de atividades do processo de contratação de serviço do
 
 # Diagrama de Atividades: Processo de Contratação de Serviço
 
-Artefato da issue [#78](https://github.com/quokequack/Workinhoo/issues/78), milestone APSI. Atende ao item 2 da AV2 (Especificação do Projeto do Sistema), que pede um diagrama de atividade de um processo importante do sistema.
+Modela o processo de contratação de serviço, o fluxo mais importante do Workinhoo. Elaborado na [issue #78](https://github.com/quokequack/Workinhoo/issues/78) do repositório do sistema.
 
 ![Diagrama de atividades do processo de contratação de serviço do Workinhoo](diagrama-atividade-contratacao-servico.png)
 
@@ -16,11 +16,11 @@ Artefato da issue [#78](https://github.com/quokequack/Workinhoo/issues/78), mile
 |---|---|
 | `diagrama-atividade-contratacao-servico.drawio` | Fonte editável, abre no diagrams.net (app.diagrams.net ou extensão do VS Code) |
 | `diagrama-atividade-contratacao-servico.svg` | Versão vetorial, indicada para a wiki e para impressão |
-| `diagrama-atividade-contratacao-servico.png` | Imagem em alta resolução (2320 x 3160 px), indicada para o documento da AV2 |
+| `diagrama-atividade-contratacao-servico.png` | Imagem em alta resolução (2320 x 3160 px), indicada para documentos e apresentações |
 
 ## Objetivo
 
-O diagrama representa o processo de negócio central do Workinhoo: a contratação de um serviço por meio de orçamento, desde a busca do prestador até a avaliação mútua após a conclusão do serviço. Segundo Bezerra (2015), quando o diagrama de atividades é aplicado à modelagem do processo do negócio, ele permite compreender o comportamento do sistema no decorrer de diversos casos de uso e a forma como esses casos de uso se relacionam ao longo do tempo. Por reunir as funcionalidades que justificam a existência do produto (busca, orçamento, acordo, recibo e avaliação), esse foi o processo escolhido como o processo importante do sistema exigido na AV2.
+O diagrama representa o processo de negócio central do Workinhoo: a contratação de um serviço por meio de orçamento, desde a busca do prestador até a avaliação mútua após a conclusão do serviço. Segundo Bezerra (2015), quando o diagrama de atividades é aplicado à modelagem do processo do negócio, ele permite compreender o comportamento do sistema no decorrer de diversos casos de uso e a forma como esses casos de uso se relacionam ao longo do tempo. Por reunir as funcionalidades que justificam a existência do produto (busca, orçamento, acordo, recibo e avaliação), esse foi o processo escolhido para representar o sistema.
 
 ## Descrição do processo
 
