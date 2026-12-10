@@ -51,7 +51,6 @@
   --ifm-menu-color: #33445b;
   --ifm-menu-color-background-active: rgba(62, 58, 168, 0.08);
   --ifm-menu-color-background-hover: var(--wk-neutral-100);
-  --ifm-footer-background-color: var(--wk-primary-darkest);
 
   --docusaurus-highlighted-code-line-bg: rgba(62, 58, 168, 0.12);
 }
@@ -77,7 +76,6 @@
   --ifm-menu-color-background-active: rgba(166, 164, 223, 0.12);
   --ifm-menu-color-background-hover: #1b1e2e;
   --ifm-navbar-shadow: 0 1px 0 #262a3d;
-  --ifm-footer-background-color: #0d0e17;
 
   --docusaurus-highlighted-code-line-bg: rgba(166, 164, 223, 0.18);
 }
@@ -159,42 +157,52 @@ body {
   text-decoration: none;
 }
 
-.markdown table {
-  display: table;
-  width: 100%;
-  border-collapse: separate;
-  border-spacing: 0;
+.table-scroll {
+  overflow-x: auto;
+  margin-bottom: var(--ifm-spacing-vertical);
   border: 1px solid var(--ifm-table-border-color);
   border-radius: 12px;
-  overflow: hidden;
+}
+
+.table-scroll > table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border: none;
+  border-collapse: separate;
+  border-spacing: 0;
   font-size: 0.93rem;
 }
 
 @media (max-width: 996px) {
-  .markdown table {
-    display: block;
-    overflow-x: auto;
+  .table-scroll > table {
+    font-size: 0.88rem;
+  }
+
+  .table-scroll > table th,
+  .table-scroll > table td {
+    width: 8.5rem;
   }
 }
 
-.markdown table thead tr {
+.table-scroll > table thead tr {
   border-bottom: none;
 }
 
-.markdown table th {
+.table-scroll > table th {
   font-weight: 600;
   text-align: left;
   color: var(--ifm-heading-color);
 }
 
-.markdown table th,
-.markdown table td {
+.table-scroll > table th,
+.table-scroll > table td {
   border: none;
   border-bottom: 1px solid var(--ifm-table-border-color);
   padding: 0.65rem 0.9rem;
 }
 
-.markdown table tr:last-child td {
+.table-scroll > table tr:last-child td {
   border-bottom: none;
 }
 
@@ -302,6 +310,7 @@ a.card:hover {
 }
 
 .footer--dark {
+  --ifm-footer-background-color: var(--wk-primary-darkest);
   --ifm-footer-link-color: #c9d3e3;
   --ifm-footer-title-color: #ffffff;
   padding-top: 3.5rem;
