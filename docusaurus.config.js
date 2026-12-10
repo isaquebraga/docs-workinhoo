@@ -3,7 +3,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 const config = {
   title: 'Workinhoo',
   tagline:
-    'Documentação técnica e guia do usuário do marketplace de trabalhos informais',
+    'Especificação, documentação técnica e guia do usuário do marketplace de trabalhos informais',
   favicon: 'img/favicon.ico',
 
   future: {
@@ -76,6 +76,12 @@ const config = {
           position: 'left',
           label: 'Documentação',
         },
+        {
+          type: 'doc',
+          docId: 'especificacao-do-projeto',
+          position: 'left',
+          label: 'Especificação (AV2)',
+        },
         { to: '/blog', label: 'Novidades', position: 'left' },
         { to: '/sobre', label: 'Sobre', position: 'left' },
         {
@@ -96,12 +102,20 @@ const config = {
               to: '/docs/intro',
             },
             {
-              label: 'Guia do Usuário',
-              to: '/docs/category/guia-do-usuario',
+              label: 'Especificação (AV2)',
+              to: '/docs/especificacao-do-projeto',
+            },
+            {
+              label: 'Diagramas UML',
+              to: '/docs/diagramas',
             },
             {
               label: 'Arquitetura',
-              to: '/docs/category/arquitetura',
+              to: '/docs/arquitetura',
+            },
+            {
+              label: 'Guia do Usuário',
+              to: '/docs/category/guia-do-usuario',
             },
           ],
         },
@@ -137,6 +151,15 @@ const config = {
         },
       ],
       copyright: `Copyright © ${new Date().getFullYear()} Isaque de Souza Braga - IFAL. Feito com Docusaurus.`,
+    },
+    mermaid: {
+      theme: { light: 'default', dark: 'dark' },
+      options: {
+        sequence: { useMaxWidth: false },
+        class: { useMaxWidth: false },
+        flowchart: { useMaxWidth: false },
+        er: { useMaxWidth: false },
+      },
     },
     prism: {
       theme: prismThemes.github,

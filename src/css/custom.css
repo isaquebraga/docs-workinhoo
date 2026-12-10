@@ -25,3 +25,15 @@
   --ifm-hero-background-color: #2b2976;
   --ifm-hero-text-color: #ffffff;
 }
+
+/* Diagramas Mermaid em tamanho natural, com rolagem horizontal quando
+   forem mais largos que a coluna de conteúdo */
+.docusaurus-mermaid-container {
+  overflow-x: auto;
+  text-align: center;
+  margin-bottom: var(--ifm-leading);
+}
+
+.docusaurus-mermaid-container > svg {
+  max-width: none !important;
+}

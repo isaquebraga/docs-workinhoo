@@ -22,6 +22,11 @@ function HomepageHeader() {
             to="/docs/intro">
             Ler a documentação
           </Link>
+          <Link
+            className="button button--outline button--secondary button--lg"
+            to="/docs/especificacao-do-projeto">
+            Especificação (AV2)
+          </Link>
         </div>
       </div>
     </header>
@@ -32,7 +37,7 @@ export default function Home() {
   return (
     <Layout
       title="Início"
-      description="Documentação técnica e guia do usuário do Workinhoo, marketplace de trabalhos informais.">
+      description="Especificação, documentação técnica e guia do usuário do Workinhoo, marketplace de trabalhos informais.">
       <HomepageHeader />
       <main>
         <HomepageFeatures />
