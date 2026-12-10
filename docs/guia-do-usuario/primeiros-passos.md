@@ -6,7 +6,7 @@ description: Como criar uma conta, confirmar o e-mail, entrar e recuperar a senh
 
 # Primeiros passos
 
-Este guia apresenta as primeiras ações no Workinhoo: criar uma conta, confirmar o e-mail, entrar no sistema e recuperar a senha. Os perfis de contratante e de prestador estão descritos na [visão geral](../intro.md).
+Este guia apresenta as primeiras ações no Workinhoo: criar uma conta, confirmar o e-mail, entrar no sistema e recuperar a senha. Os perfis de contratador e de prestador estão descritos na [visão geral](../intro.md).
 
 ## Criar uma conta
 
@@ -30,7 +30,7 @@ Preencha os campos e clique em **Próximo**:
 
 Na segunda etapa, o sistema pergunta: **Você deseja oferecer serviços na plataforma?**
 
-- **Não, apenas quero contratar:** o cadastro é concluído como contratante.
+- **Não, apenas quero contratar:** o cadastro é concluído como contratador.
 - **Sim, quero prestar serviços:** o formulário passa a exibir as informações profissionais:
   - **Especialidades:** ao menos uma, escolhida em um catálogo com 50 opções, como eletricista, diarista e tatuador(a);
   - **Descrição profissional:** apresentação dos serviços oferecidos;
@@ -64,4 +64,4 @@ Somente o código mais recente é válido: cada nova solicitação substitui a a
 
 ## Próximos passos
 
-Com a conta criada e confirmada, o contratante já pode encontrar prestadores e [solicitar orçamentos](./orcamentos.md).
+Com a conta criada e confirmada, o contratador já pode encontrar prestadores e [solicitar orçamentos](./orcamentos.md).

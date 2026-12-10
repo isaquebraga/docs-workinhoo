@@ -10,7 +10,7 @@ const FeatureList = [
     description: (
       <>
         A busca considera os bairros atendidos por cada profissional e mostra
-        primeiro quem trabalha na região do cliente.
+        primeiro quem trabalha na região do contratador.
       </>
     ),
   },
@@ -29,7 +29,7 @@ const FeatureList = [
     image: '/img/recurso-contato.svg',
     description: (
       <>
-        O cliente solicita um orçamento pela plataforma e combina os detalhes
+        O contratador solicita um orçamento pela plataforma e combina os detalhes
         diretamente com o profissional pelo WhatsApp.
       </>
     ),
