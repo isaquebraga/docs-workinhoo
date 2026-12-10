@@ -40,6 +40,8 @@ A API separa o código por responsabilidade e mantém o vocabulário do domínio
 - `app/Models`: representam as tabelas do banco de dados;
 - `app/Events`, `app/Listeners` e `app/Mail`: disparam e montam os e-mails.
 
+A organização completa em pacotes, com as dependências entre eles, está no [diagrama de pacotes](./diagrama-de-pacotes.md), e a aplicação do padrão MVC pelo Laravel e pelo Vue.js está descrita em [Padrão MVC e frameworks](./mvc-e-framework.md).
+
 A qualidade do código é verificada a cada envio à branch principal por um workflow de integração contínua, que executa o Laravel Pint (padrão de formatação), o PHPStan (análise estática) e o Pest (testes automatizados).
 
 ## Autenticação

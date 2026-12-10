@@ -1,5 +1,5 @@
 ---
-sidebar_position: 3
+sidebar_position: 6
 title: API REST
 description: Endpoints da API do Workinhoo, autenticação por sessão e fluxo de orçamento.
 ---
@@ -85,7 +85,7 @@ Todas as rotas de portfólio exigem sessão ativa.
 | Método | Rota                                       | Descrição                                                             |
 | ------ | ------------------------------------------ | --------------------------------------------------------------------- |
 | POST   | `/api/orcamentos/nova-solicitacao`         | Registra uma solicitação de orçamento e avisa o prestador por e-mail. |
-| POST   | `/api/orcamentos/nova-resposta`            | Registra o valor e a observação do prestador e avisa o contratante.   |
+| POST   | `/api/orcamentos/nova-resposta`            | Registra o valor e a observação do prestador e avisa o contratador.   |
 | POST   | `/api/orcamentos/aceitar/{idSolicitacao}`  | Aceita o orçamento e cria o acordo.                                   |
 | PUT    | `/api/orcamentos/recusar/{idSolicitacao}`  | Recusa o orçamento.                                                   |
 | GET    | `/api/orcamentos/redirect/{idSolicitacao}` | Redireciona para a conversa com o prestador no WhatsApp.              |
@@ -100,7 +100,7 @@ O diagrama de sequência a seguir mostra como as rotas de orçamento se combinam
 
 ```mermaid
 sequenceDiagram
-  actor C as Contratante
+  actor C as Contratador
   participant A as API
   actor P as Prestador
   C->>A: POST /api/orcamentos/nova-solicitacao
@@ -113,6 +113,8 @@ sequenceDiagram
   A-->>C: Redireciona para wa.me
   C->>P: Conversa pelo WhatsApp
 ```
+
+Os diagramas de sequência de cada caso de uso, com as classes da API que participam de cada etapa, estão em [Diagramas de sequência](../diagramas/sequencia/README.md).
 
 :::danger[Arquivo .env]
 O arquivo `.env` contém a chave da aplicação (`APP_KEY`) e as credenciais do banco de dados e do servidor de e-mail. Ele nunca deve ser versionado nem compartilhado; novas variáveis devem ser documentadas no `.env.example`.

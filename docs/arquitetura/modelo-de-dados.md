@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 5
 title: Modelo de dados
 description: Tabelas do banco de dados PostgreSQL do Workinhoo, relacionamentos e modelo de localização dos prestadores.
 ---
@@ -12,7 +12,7 @@ Os dados do Workinhoo são armazenados no PostgreSQL 16. As tabelas são criadas
 
 | Tabela | Descrição | Colunas principais |
 | --- | --- | --- |
-| `usuarios` | Pessoas cadastradas, contratantes ou prestadores | `uuid`, `nome`, `email`, `contato`, `path_foto`, `is_prestador` |
+| `usuarios` | Pessoas cadastradas, contratadores ou prestadores | `uuid`, `nome`, `email`, `contato`, `path_foto`, `is_prestador` |
 | `prestadores` | Dados profissionais do usuário prestador | `usuario_id`, `descricao`, `instagram`, `cidade_id`, `atende_cidade_toda`, `latitude`, `longitude` |
 | `especialidades` | Catálogo de serviços, com 50 registros iniciais | `nome` |
 | `prestador_especialidades` | Especialidades oferecidas por cada prestador | `prestador_id`, `especialidade_id`, `subcategorias` (JSON) |
@@ -20,7 +20,7 @@ Os dados do Workinhoo são armazenados no PostgreSQL 16. As tabelas são criadas
 | `prestador_bairros` | Bairros atendidos por cada prestador | `prestador_id`, `bairro_id` |
 | `portfolios_prestadores` | Itens do portfólio dos prestadores | `uuid`, `prestador_id`, `descricao`, `midia_path` |
 | `prestadores_orcamentos` | Solicitações de orçamento e respostas dos prestadores | `solicitante_id`, `prestador_id`, `especialidade_prestador_id`, `descricao`, `valor`, `aceito`, `observacao_prestador` |
-| `acordos` | Orçamentos aceitos pelos contratantes | `orcamento_id`, `finalizado` |
+| `acordos` | Orçamentos aceitos pelos contratadores | `orcamento_id`, `finalizado` |
 | `recibos` | Registro dos serviços concluídos | `acordo_id`, `data_servico` |
 | `email_verification_tokens` e `password_reset_tokens` | Códigos de verificação de e-mail e de recuperação de senha | `email`, `token`, `created_at` |
 
@@ -39,6 +39,7 @@ erDiagram
   PRESTADORES ||--o{ PORTFOLIOS_PRESTADORES : exibe
   USUARIOS ||--o{ PRESTADORES_ORCAMENTOS : solicita
   PRESTADORES ||--o{ PRESTADORES_ORCAMENTOS : recebe
+  ESPECIALIDADES ||--o{ PRESTADORES_ORCAMENTOS : "refere-se a"
   PRESTADORES_ORCAMENTOS ||--o| ACORDOS : gera
   ACORDOS ||--o| RECIBOS : gera
 ```
@@ -53,7 +54,7 @@ Usuários, prestadores e itens de portfólio possuem, além do `id` numérico, u
 
 A localização é o centro da busca de prestadores. A hierarquia segue a divisão administrativa brasileira: o estado possui cidades, e cada cidade possui bairros. Cidades homônimas de estados diferentes são distinguidas pela combinação do estado com o `slug` da cidade, e cada bairro pode ser ativado ou desativado pela coluna `ativo`.
 
-Cada bairro é representado por um único ponto central, o centroide, gravado nas colunas `latitude` e `longitude`, em vez de um polígono com os seus limites. Polígonos exigiriam dados geográficos precisos, difíceis de obter e de manter; para aproximar clientes e prestadores, basta saber em que região o usuário está.
+Cada bairro é representado por um único ponto central, o centroide, gravado nas colunas `latitude` e `longitude`, em vez de um polígono com os seus limites. Polígonos exigiriam dados geográficos precisos, difíceis de obter e de manter; para aproximar contratadores e prestadores, basta saber em que região o usuário está.
 
 A busca "perto de mim" ocorre em dois passos:
 
