@@ -9,7 +9,7 @@ description: "Índice da especificação do Workinhoo: requisitos, casos de uso,
 
 A especificação descreve o que o Workinhoo deve fazer e como ele está organizado por dentro. Ela parte do documento de requisitos, detalha os casos de uso do processo de orçamento, modela esse processo com diagramas UML e situa as classes envolvidas na arquitetura do sistema.
 
-A fonte destas páginas fica na pasta [`docs/`](https://github.com/quokequack/Workinhoo/tree/main/docs) do repositório principal do sistema, junto com o código.
+A fonte destas páginas fica na pasta [`docs/`](https://github.com/quokequack/Workinhoo/tree/main/docs) do repositório principal do sistema, junto com o código. A especificação foi revisada em 16/12/2026 para corresponder ao código da branch `main` da API e do front-end, depois da integração completa das telas à API.
 
 ## Equipe
 

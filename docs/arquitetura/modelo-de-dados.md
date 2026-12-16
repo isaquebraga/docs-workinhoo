@@ -12,16 +12,20 @@ Os dados do Workinhoo são armazenados no PostgreSQL 16. As tabelas são criadas
 
 | Tabela | Descrição | Colunas principais |
 | --- | --- | --- |
-| `usuarios` | Pessoas cadastradas, contratadores ou prestadores | `uuid`, `nome`, `email`, `contato`, `path_foto`, `is_prestador` |
-| `prestadores` | Dados profissionais do usuário prestador | `usuario_id`, `descricao`, `instagram`, `cidade_id`, `atende_cidade_toda`, `latitude`, `longitude` |
-| `especialidades` | Catálogo de serviços, com 50 registros iniciais | `nome` |
-| `prestador_especialidades` | Especialidades oferecidas por cada prestador | `prestador_id`, `especialidade_id`, `subcategorias` (JSON) |
+| `usuarios` | Pessoas cadastradas, contratadores ou prestadores | `uuid`, `nome`, `email`, `email_verified_at`, `contato`, `path_foto`, `is_prestador`, `excluido_em` |
+| `prestadores` | Dados profissionais do usuário prestador | `usuario_id`, `descricao`, `instagram`, `cidade_id`, `atende_cidade_toda`, `latitude`, `longitude`, `precos_referencia`, `formas_pagamento`, `extras` |
+| `categorias_servicos` | Categorias que agrupam as especialidades, com 10 registros iniciais | `nome`, `slug` |
+| `especialidades` | Catálogo de serviços, com 50 registros iniciais | `nome`, `categoria_id` |
+| `prestador_especialidades` | Especialidades oferecidas por cada prestador | `prestador_id`, `especialidade_id`, `preco_base`, `servicos` (JSON) |
 | `estados`, `cidades` e `bairros` | Hierarquia geográfica | `uf`; `codigo_ibge` e `slug`; `latitude`, `longitude` e `ativo` |
 | `prestador_bairros` | Bairros atendidos por cada prestador | `prestador_id`, `bairro_id` |
-| `portfolios_prestadores` | Itens do portfólio dos prestadores | `uuid`, `prestador_id`, `descricao`, `midia_path` |
-| `prestadores_orcamentos` | Solicitações de orçamento e respostas dos prestadores | `solicitante_id`, `prestador_id`, `especialidade_prestador_id`, `descricao`, `valor`, `aceito`, `observacao_prestador` |
+| `portfolios_prestadores` | Itens do portfólio dos prestadores | `uuid`, `prestador_id`, `titulo`, `descricao`, `categorias`, `midia_path` |
+| `prestadores_orcamentos` | Solicitações de orçamento e respostas dos prestadores | `solicitante_id`, `prestador_id`, `especialidade_prestador_id`, `servico`, `descricao`, `cidade`, `bairro`, `horarios`, `anexos`, `valor`, `observacao_prestador`, `aceito`, `respondido_em`, `decidido_em`, `cancelado_em` |
 | `acordos` | Orçamentos aceitos pelos contratadores | `orcamento_id`, `finalizado` |
 | `recibos` | Registro dos serviços concluídos | `acordo_id`, `data_servico` |
+| `avaliacoes` | Avaliações feitas pelas duas partes depois da conclusão do serviço | `solicitacao_id`, `prestador_id`, `usuario_id` (autor), `avaliado_id`, `papel_avaliado`, `nota`, `comentario`, `tags` |
+| `avaliacoes_midias` e `avaliacoes_estatisticas` | Fotos das avaliações e quantidade de avaliações de cada prestador | `avaliacao_id`, `midia_path`; `prestador_id`, `qtd_avaliacoes` |
+| `notificacoes` | Notificações exibidas no sistema | `id` (UUID), `usuario_id`, `solicitacao_id`, `tipo`, `titulo`, `texto`, `lida_em` |
 | `email_verification_tokens` e `password_reset_tokens` | Códigos de verificação de e-mail e de recuperação de senha | `email`, `token`, `created_at` |
 
 Além dessas, o Laravel mantém tabelas de infraestrutura para sessões, cache e fila (`sessions`, `cache` e `jobs`).
@@ -36,15 +40,24 @@ erDiagram
   USUARIOS ||--o| PRESTADORES : "pode ser"
   PRESTADORES }o--o{ BAIRROS : atende
   PRESTADORES }o--o{ ESPECIALIDADES : oferece
+  CATEGORIAS_SERVICOS ||--o{ ESPECIALIDADES : agrupa
   PRESTADORES ||--o{ PORTFOLIOS_PRESTADORES : exibe
   USUARIOS ||--o{ PRESTADORES_ORCAMENTOS : solicita
   PRESTADORES ||--o{ PRESTADORES_ORCAMENTOS : recebe
   ESPECIALIDADES ||--o{ PRESTADORES_ORCAMENTOS : "refere-se a"
   PRESTADORES_ORCAMENTOS ||--o| ACORDOS : gera
   ACORDOS ||--o| RECIBOS : gera
+  PRESTADORES_ORCAMENTOS ||--o{ AVALIACOES : recebe
+  USUARIOS ||--o{ AVALIACOES : escreve
+  AVALIACOES ||--o{ AVALIACOES_MIDIAS : contem
+  PRESTADORES ||--o| AVALIACOES_ESTATISTICAS : resume
+  USUARIOS ||--o{ NOTIFICACOES : recebe
+  PRESTADORES_ORCAMENTOS |o--o{ NOTIFICACOES : "referente a"
 ```
 
 As relações de muitos para muitos entre prestadores e bairros e entre prestadores e especialidades são implementadas pelas tabelas associativas `prestador_bairros` e `prestador_especialidades`.
+
+O status de uma solicitação não é gravado em uma coluna própria: ele é calculado a partir dos campos `cancelado_em`, `aceito`, `valor` e `observacao_prestador` e do campo `finalizado` do acordo, pela enumeração `StatusSolicitacao` (aguardando resposta, respondida, aceita, recusada, concluída ou cancelada).
 
 :::note[Identificadores públicos]
 Usuários, prestadores e itens de portfólio possuem, além do `id` numérico, um `uuid` gerado automaticamente na criação do registro. Esse identificador público aparece, por exemplo, nas respostas de autenticação e nas rotas de portfólio da API.

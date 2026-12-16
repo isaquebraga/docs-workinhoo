@@ -25,12 +25,12 @@ Os trabalhadores informais dependem quase exclusivamente da indicação "boca a 
 
 | Perfil | O que faz no sistema |
 | --- | --- |
-| Contratador | Busca prestadores que atendem o seu bairro, consulta perfis e portfólios e solicita orçamentos. |
-| Prestador | Divulga especialidades, bairros atendidos e portfólio, e responde às solicitações de orçamento. |
+| Contratador | Busca prestadores que atendem o seu bairro, consulta perfis e portfólios, solicita orçamentos, aceita ou recusa as propostas e avalia o serviço. |
+| Prestador | Divulga especialidades, serviços com preços, bairros atendidos e portfólio, responde às solicitações de orçamento, conclui os serviços e avalia os contratadores. |
 
 ## Escopo
 
-O Workinhoo não realiza intermediação financeira. A plataforma registra o contato entre contratador e prestador, mas o pagamento, o contrato e o acompanhamento do serviço ficam a cargo das partes.
+O Workinhoo não realiza intermediação financeira. A plataforma registra a solicitação, o orçamento, o acordo entre contratador e prestador, a conclusão do serviço com o recibo e as avaliações, mas o pagamento e o contrato ficam a cargo das partes.
 
 :::info[Código-fonte]
 O código-fonte está disponível no repositório [quokequack/Workinhoo](https://github.com/quokequack/Workinhoo).

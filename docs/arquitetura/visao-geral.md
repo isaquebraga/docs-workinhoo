@@ -16,6 +16,8 @@ flowchart LR
   A --> B[("PostgreSQL 16")]
   A -->|fila| E[Envio de e-mails]
   A -.->|carga de cidades| I[API do IBGE]
+  A -.->|busca por CEP| V[ViaCEP]
+  A -.->|bairro pelo GPS| G[Serviço de geocodificação]
   U -.->|negociação| W[WhatsApp]
 ```
 
@@ -24,20 +26,24 @@ flowchart LR
 | Componente | Tecnologias | Responsabilidade |
 | --- | --- | --- |
 | Front-end | Vue 3, TypeScript, Vite, Pinia, Vue Router, Axios e Leaflet | Telas, navegação, chamadas à API e mapa para a localização do prestador. |
-| API | Laravel 13, PHP 8.4 e Laravel Sanctum | Regras de negócio, autenticação, validação dos dados e envio de e-mails. |
+| API | Laravel 13, PHP 8.4 e Laravel Sanctum | Regras de negócio, autenticação, autorização, validação dos dados, notificações e envio de e-mails. |
 | Servidor web | Nginx | Recebe as requisições na porta 8000 e as encaminha ao PHP-FPM. |
-| Banco de dados | PostgreSQL 16 | Persistência de usuários, prestadores, localidades e orçamentos. |
+| Banco de dados | PostgreSQL 16 | Persistência de usuários, prestadores, localidades, orçamentos, acordos, recibos, avaliações e notificações. |
 | Fila | Laravel Queue, com driver `database` | Processamento assíncrono dos e-mails. |
 
 ## Organização do código da API
 
 A API separa o código por responsabilidade e mantém o vocabulário do domínio em português:
 
-- `app/Http/Controllers`: recebem as requisições e devolvem as respostas;
+- `app/Http/Controllers`: recebem as requisições e devolvem as respostas; o processo de orçamento fica no `IntegracaoOrcamentoController`;
 - `app/Http/Requests`: validam os dados de entrada;
-- `app/Actions`: executam cada caso de uso, como `CriaPrestador` e `AceitaOrcamento`;
+- `app/Http/Resources`: convertem os modelos na representação JSON devolvida ao front-end;
+- `app/Actions`: executam cada caso de uso, como `CriaPrestador`, `BuscaPrestadores` e `CriaAvaliacao`;
+- `app/Services`: coordenam operações compostas e as integrações com o IBGE, o ViaCEP e a geocodificação;
 - `app/DTO`: transportam os dados entre as camadas;
-- `app/Models`: representam as tabelas do banco de dados;
+- `app/Models` e `app/Enums`: representam as tabelas do banco de dados e o status das solicitações;
+- `app/Policies`: autorizam o acesso às solicitações, aos acordos e aos portfólios;
+- `app/Observers`: geram as notificações quando uma solicitação, um acordo ou uma avaliação muda;
 - `app/Events`, `app/Listeners` e `app/Mail`: disparam e montam os e-mails.
 
 A organização completa em pacotes, com as dependências entre eles, está no [diagrama de pacotes](./diagrama-de-pacotes.md), e a aplicação do padrão MVC pelo Laravel e pelo Vue.js está descrita em [Padrão MVC e frameworks](./mvc-e-framework.md).
@@ -67,4 +73,4 @@ Quando a branch principal de um submódulo recebe um novo commit, um workflow do
 
 ## Implantação
 
-O front-end possui um `Caddyfile` para servir os arquivos estáticos gerados pelo Vite. A API possui um `Dockerfile` para a aplicação, um `Dockerfile.worker` para o processamento da fila e um script de inicialização para a plataforma Railway, na pasta `railway/`.
+A API e o front-end são publicados na Vercel como contêineres, a partir dos arquivos `Dockerfile.vercel` de cada repositório; na API, o `vercel.json` encaminha todas as rotas ao contêiner. O front-end também possui um `Caddyfile` para servir os arquivos estáticos gerados pelo Vite. A API mantém o `Dockerfile` da aplicação, um `Dockerfile.worker` para o processamento da fila e o script de inicialização da plataforma Railway, na pasta `railway/`.

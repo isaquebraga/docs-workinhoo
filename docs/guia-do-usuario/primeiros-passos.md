@@ -45,7 +45,7 @@ Ao concluir, o sistema exibe a mensagem **Conta criada com sucesso!**.
 
 ## Confirmar o e-mail
 
-Após o cadastro, o Workinhoo envia um código de verificação para o e-mail informado. O código tem prazo de validade e, se expirar, é possível solicitar um novo envio. Por segurança, as respostas do cadastro e do reenvio são genéricas e não revelam se um e-mail já está cadastrado.
+Depois de entrar, abra **Configurações** e, na seção do e-mail, peça o envio do código de verificação. Digite o código recebido para confirmar o endereço. O código vale por 15 minutos e, se expirar, é possível pedir um novo envio. A confirmação não é obrigatória para usar o sistema, mas garante que os avisos de orçamento cheguem ao endereço certo.
 
 ## Entrar no sistema
 
